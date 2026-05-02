@@ -1,0 +1,49 @@
+[versions]
+kotlin            = "1.9.25"
+ktor              = "2.3.12"
+coroutines        = "1.8.1"
+serialization     = "1.7.1"
+nimbusJose        = "9.40"
+bouncyCastle      = "1.78.1"
+slf4j             = "2.0.13"
+logback           = "1.5.6"
+langchain4j       = "0.32.0"
+springAi          = "1.0.0"
+mcpKotlin         = "0.4.0"
+junit             = "5.11.0"
+mockk             = "1.13.11"
+wireMock          = "3.6.0"
+jmh               = "1.37"
+dokka             = "1.9.20"
+ktlint            = "12.1.1"
+detekt            = "1.23.6"
+mavenPublish      = "0.29.0"
+
+[libraries]
+ktor-client-core          = { module = "io.ktor:ktor-client-core",                    version.ref = "ktor" }
+ktor-client-cio           = { module = "io.ktor:ktor-client-cio",                     version.ref = "ktor" }
+ktor-client-content-negotiation = { module = "io.ktor:ktor-client-content-negotiation", version.ref = "ktor" }
+ktor-serialization-kotlinx-json = { module = "io.ktor:ktor-serialization-kotlinx-json", version.ref = "ktor" }
+ktor-client-logging       = { module = "io.ktor:ktor-client-logging",                 version.ref = "ktor" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serialization" }
+kotlinx-coroutines-core   = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core",    version.ref = "coroutines" }
+kotlinx-coroutines-test   = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test",    version.ref = "coroutines" }
+nimbus-jose               = { module = "com.nimbusds:nimbus-jose-jwt",                version.ref = "nimbusJose" }
+bouncy-castle             = { module = "org.bouncycastle:bcpkix-jdk18on",             version.ref = "bouncyCastle" }
+slf4j-api                 = { module = "org.slf4j:slf4j-api",                         version.ref = "slf4j" }
+logback-classic           = { module = "ch.qos.logback:logback-classic",              version.ref = "logback" }
+langchain4j-core          = { module = "dev.langchain4j:langchain4j-core",            version.ref = "langchain4j" }
+spring-ai-core            = { module = "org.springframework.ai:spring-ai-core",       version.ref = "springAi" }
+mcp-kotlin-sdk            = { module = "io.modelcontextprotocol:kotlin-sdk",          version.ref = "mcpKotlin" }
+junit-jupiter             = { module = "org.junit.jupiter:junit-jupiter",             version.ref = "junit" }
+mockk                     = { module = "io.mockk:mockk",                             version.ref = "mockk" }
+wiremock                  = { module = "org.wiremock:wiremock-jetty12",               version.ref = "wireMock" }
+jmh-core                  = { module = "org.openjdk.jmh:jmh-core",                   version.ref = "jmh" }
+
+[plugins]
+kotlin-jvm           = { id = "org.jetbrains.kotlin.jvm",                  version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+dokka                = { id = "org.jetbrains.dokka",                        version.ref = "dokka" }
+ktlint               = { id = "org.jlleitschuh.gradle.ktlint",              version.ref = "ktlint" }
+detekt               = { id = "io.gitlab.arturbosch.detekt",                version.ref = "detekt" }
+mavenPublish         = { id = "com.vanniktech.maven.publish",               version.ref = "mavenPublish" }
